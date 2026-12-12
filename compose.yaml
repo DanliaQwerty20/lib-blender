@@ -1,0 +1,13 @@
+services:
+  reels:
+    build: .
+    restart: unless-stopped
+    ports:
+      - "127.0.0.1:8137:8000"
+    environment:
+      REELS_ADMIN_PASSWORD: ${REELS_ADMIN_PASSWORD:?Set a new admin password}
+      REELS_LIVE: ${REELS_LIVE:-0}
+      REELS_PUBLIC_BASE_URL: ${REELS_PUBLIC_BASE_URL:?Set your HTTPS origin}
+    volumes:
+      - ./data:/app/data
+      - ./secrets:/app/secrets

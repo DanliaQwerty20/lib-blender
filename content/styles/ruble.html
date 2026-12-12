@@ -1,0 +1,49 @@
+<!doctype html><html lang="ru"><meta charset="utf-8"><title>Один рубль · тест движения</title>
+<style>body{margin:0;background:#181b1e;display:grid;place-items:center}canvas{height:100dvh;max-width:100%;object-fit:contain}</style>
+<canvas width="720" height="1280"></canvas><script>
+const c=document.querySelector('canvas'),g=c.getContext('2d'), ink='#122833',paper='#f7f0db',red='#cb3924',gold='#ffd050';
+const grain=document.createElement('canvas');grain.width=720;grain.height=1280;
+const ctx=grain.getContext('2d'),pixels=ctx.createImageData(720,1280);
+let seed=9;
+for(let i=3;i<pixels.data.length;i+=4){seed=(seed*16807)%2147483647;pixels.data[i]=seed%22}
+ctx.putImageData(pixels,0,0);
+function box(x,y,w,h,col){g.fillStyle=col;g.fillRect(x,y,w,h)}
+function dot(x,y,r,col){g.beginPath();g.arc(x,y,r,0,7);g.fillStyle=col;g.fill()}
+function txt(s,x,y,size,color=ink,weight=900){g.font=weight+' '+size+'px Arial';g.fillStyle=color;g.textAlign='center';g.fillText(s,x,y,650)}
+function pose(x,y,a,fn){g.save();g.translate(x,y);g.rotate(a);fn();g.restore()}
+function render(t){
+const u=(s,d)=>Math.min(1,Math.max(0,(t-s)/d)), ease=(s,d)=>1-(1-u(s,d))**3;
+box(0,0,720,1280,paper);
+for(let x=0;x<720;x+=36)box(x,0,1,1280,'#12283312');
+for(let y=0;y<1280;y+=36)box(0,y,720,1,'#12283312');
+box(48,85,624,3,ink);txt('РОССИЯ     /     КРЕДИТЫ     /     С 01.09.2025',360,126,22,ink,700);
+txt('СКОЛЬКО СТОИТ',360,235,62);txt('ОДИН РУБЛЬ?',360,318,80,red);
+let f=ease(1.7,.65);
+pose(360,581-134*f,-.055*(1-f),()=>{
+box(-291,-71,594,161,'#12283328');box(-297,-80,594,160,ink);
+txt('200 00'+(t<1.28?'0':'1')+' ₽',0,33,96,paper);});
+if(t<1.7){
+let v=u(0,1.28),y=878-799*v+472*v*v;
+pose(142+346*v,y,6.28*v,()=>{dot(0,6,80,ink);dot(0,0,80,red);dot(0,0,71,gold);dot(0,0,63,red);txt('+1',0,23,70,paper)});
+}
+if(t>=1.28&&t<1.8){let k=u(1.28,.52);g.globalAlpha=1-k;for(let i=0;i<12;i++)pose(493,570,i*.524,()=>box(60+90*k,-3,43,6,red));g.globalAlpha=1}
+if(t>=1.7){
+g.globalAlpha=f;txt('ДОСТУП К ДЕНЬГАМ',360,578,25,ink,700);
+let hours=48*u(2.55,3.8);
+for(let i=0;i<2;i++){
+const x=204+i*312,y=778,limit=i?48:4,h=Math.min(hours,limit),col=i?red:ink;
+txt(i?'200 001 ₽':'200 000 ₽',x,646,37,col);
+dot(x,y,105,col);dot(x,y,99,paper);
+for(let j=0;j<12;j++)pose(x,y,j*Math.PI/6,()=>box(-2,-95,4,12,col));
+pose(x,y,h*Math.PI/6,()=>box(-5,-66,10,75,col));dot(x,y,10,col);
+txt(Math.floor(h)+' ч',x,950,58,col);
+const a=12+Math.floor(h);txt(['ПН','ВТ','СР'][Math.floor(a/24)]+' · '+String(a%24).padStart(2,'0')+':00',x,991,25,col,700)
+}
+g.globalAlpha=1;
+}
+let k=ease(6.32,.42);pose(360,1075+380*(1-k),-.03,()=>{box(-309,-55,618,104,red);txt('+44 ЧАСА',0,29,81,paper)});
+txt('Для кредитов с периодом охлаждения · Банк России',360,1187,23,ink,700);
+g.drawImage(grain,0,0)
+}
+if(!location.search)requestAnimationFrame(function tick(t){render(t/1000%9);requestAnimationFrame(tick)});
+</script></html>

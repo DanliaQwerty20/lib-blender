@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Reels Studio</title>
+  <link rel="stylesheet" href="/admin.css">
+</head>
+<body>
+  <main class="admin-shell">
+<header class="admin-header"><strong>REELS / STUDIO</strong>
+<button class="button secondary" id="refreshButton">Обновить</button></header>
+    <section class="overview content-overview" aria-labelledby="pageTitle">
+      <div>
+        <p class="eyebrow">Закрытая панель</p>
+        <h1 id="pageTitle">Публикации</h1>
+        <p class="subtitle">Загружайте Shorts и Reels и назначайте время выхода.</p>
+      </div>
+      <div class="metrics content-metrics" aria-label="Состояние очереди">
+        <div class="metric"><span id="queuedCount">—</span><small>в очереди</small></div>
+        <div class="metric"><span id="publishedCount">—</span><small>опубликовано</small></div>
+        <div class="metric"><span id="failedCount">—</span><small>с ошибкой</small></div>
+      </div>
+    </section>
+
+    <div class="mode-banner" id="modeBanner" role="status">Проверяем режим публикации…</div>
+
+<p>Ближайший выход · <strong id="nextPublication"></strong></p>
+    <section class="content-layout">
+      <form class="content-form table-card" id="publicationForm">
+        <div>
+          <p class="eyebrow">Новая публикация</p>
+          <h2>Добавить в очередь</h2>
+        </div>
+        <label class="field">
+          Платформа
+          <select id="platformInput" name="platform">
+            <option value="youtube">YouTube Shorts</option>
+<option value="instagram">Instagram Reels</option>
+          </select>
+        </label>
+        <label class="field">
+          MP4 до 100 МБ
+          <input id="videoInput" name="video" type="file" accept="video/mp4,.mp4" required>
+        </label>
+        <label class="field">
+          <span id="titleLabel">Заголовок</span>
+          <input id="titleInput" name="title" maxlength="100" required placeholder="Название выпуска">
+        </label>
+        <label class="field">
+          Дата и время
+          <input id="publishAtInput" name="publishAtLocal" type="datetime-local" required>
+        </label>
+        <label class="field">
+          Описание
+          <textarea id="descriptionInput" name="description" maxlength="5000" rows="6" placeholder="Короткий текст, ссылка и призыв к действию"></textarea>
+        </label>
+        <label class="field">
+          Теги через запятую
+          <input id="tagsInput" name="tags" maxlength="800" placeholder="хроника, события">
+        </label>
+<small>Время на этом устройстве. Теги передаются только в YouTube.</small>
+        <p class="login-error" id="formError" role="alert"></p>
+        <button class="button content-submit" id="submitButton" type="submit">Добавить в очередь</button>
+      </form>
+
+      <section class="publication-section" aria-labelledby="queueTitle">
+        <div class="publication-heading">
+          <div>
+            <p class="eyebrow">Расписание</p>
+            <h2 id="queueTitle">Очередь роликов</h2>
+          </div>
+          <div>
+            <p id="statusText" class="status" role="status">Загружаем…</p>
+            <button class="story-action" id="stoppedToggle" type="button" hidden>Показать остановленные</button>
+          </div>
+        </div>
+        <div class="publication-list" id="publicationList"></div>
+        <div class="empty table-card" id="emptyState" hidden>
+          <strong>Очередь пока пуста</strong>
+          <span>Добавьте первый MP4 через форму слева.</span>
+        </div>
+      </section>
+    </section>
+</main><script src="/admin.js" defer></script></body></html>

@@ -1,0 +1,8 @@
+*
+!publisher/
+!publisher/*.py
+!web/
+!web/*
+!requirements.txt
+!app.py
+**/__pycache__/

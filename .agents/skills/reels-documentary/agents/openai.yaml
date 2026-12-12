@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reels Documentary"
+  short_description: "Постановка вертикальных документальных роликов"
+  default_prompt: "Используй $reels-documentary для подготовки вертикальной документальной сцены."

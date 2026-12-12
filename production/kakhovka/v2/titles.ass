@@ -1,0 +1,20 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1080
+PlayResY: 1920
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Date,Segoe UI,38,&H0026231C,&H00FFFFFF,&H00EAF3F6,&H66000000,-1,0,0,0,100,100,1,0,3,9,0,7,0,0,0,1
+Style: Note,Segoe UI,30,&H00F3F4EF,&H00FFFFFF,&H6518120A,&H66000000,-1,0,0,0,100,100,3,0,3,8,0,7,0,0,0,1
+Style: Speech,Segoe UI,74,&H00FAFAFA,&H00FFFFFF,&H850E110A,&H76040702,-1,0,0,0,100,100,0,0,1,2.4,2,2,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 1,0:00:00.00,0:00:06.00,Date,,0,0,0,,{\pos(76,176)} ЮГ УКРАИНЫ   /   ИЮНЬ 2023 
+Dialogue: 1,0:00:00.00,0:00:06.00,Note,,0,0,0,,{\pos(75,232)} ИЛЛЮСТРАЦИЯ 
+Dialogue: 2,0:00:00.10,0:00:02.30,Speech,,0,0,0,,{\pos(514,1446)\fad(90,130)\blur1}Зачем везти воду…
+Dialogue: 2,0:00:02.54,0:00:04.08,Speech,,0,0,0,,{\pos(514,1446)\fad(80,60)\blur1}туда, где целые улицы
+Dialogue: 2,0:00:04.08,0:00:06.00,Speech,,0,0,0,,{\pos(514,1446)\fad(60,140)\blur1}уже под водой?
