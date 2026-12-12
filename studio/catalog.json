@@ -52,5 +52,12 @@
     "license": "project",
     "credit": "Reels Studio",
     "source": "../production/kakhovka/cut/shore.py"
+  },
+  "pour": {
+    "label": "Б1 · открытая бутылка и стакан, 144 кадра",
+    "file": "assets/pour.blend",
+    "license": "project",
+    "credit": "Reels Studio",
+    "source": "../production/kakhovka/cut/pour.py"
   }
 }

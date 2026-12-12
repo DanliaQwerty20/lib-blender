@@ -1,0 +1,4 @@
+interface:
+  display_name: "Blender Studio"
+  short_description: "Карта библиотеки, постановка, рендер и монтаж"
+  default_prompt: "Используй $blender-studio, сверь каталог и планы, обнови карту проекта после изменений."
