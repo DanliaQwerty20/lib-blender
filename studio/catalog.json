@@ -45,5 +45,12 @@
     "source": "../production/kakhovka/v2/opening.blend",
     "license": "project",
     "credit": "Reels Studio"
+  },
+  "shore": {
+    "label": "Обмелевший берег и причал, 144 кадра",
+    "file": "assets/shore.blend",
+    "license": "project",
+    "credit": "Reels Studio",
+    "source": "../production/kakhovka/cut/shore.py"
   }
 }
