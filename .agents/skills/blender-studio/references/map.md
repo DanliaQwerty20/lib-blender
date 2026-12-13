@@ -68,6 +68,7 @@
 │   │   │   ├── assemble.py
 │   │   │   ├── finish_pour.py
 │   │   │   ├── kakhovka-42s-v2.mp4
+│   │   │   ├── kakhovka-42s-v3.mp4
 │   │   │   ├── kakhovka-42s.mp4
 │   │   │   ├── pour.py
 │   │   │   ├── revise.py

@@ -2,7 +2,7 @@
 
 [16 выпусков и раскадровки](content/series/README.md) · [Галерея](studio/series/gallery.jpg) · [Пакетный рендер](studio/series/README.md) · [Монтажная таблица](production/offsets.csv) · [Резерв тем](content/reserve.md)
 
-[План производства A1–A8](production/kakhovka/episode.json) · [Монтаж v2](production/kakhovka/cut/kakhovka-42s-v2.mp4) · [Кадры A6](studio/scenes/shore.jpg)
+[План производства A1–A8](production/kakhovka/episode.json) · [Монтаж v3](production/kakhovka/cut/kakhovka-42s-v3.mp4) · [Кадры A6](studio/scenes/shore.jpg) · [Кадры A8](studio/scenes/pour.jpg)
 
 Библиотека компонентов Blender и производство вертикальных документальных роликов. Команды запускаются из корня репозитория.
 
