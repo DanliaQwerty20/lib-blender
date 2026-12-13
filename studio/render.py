@@ -146,7 +146,7 @@ def build(name, mode):
     target = out/("sheet.jpg" if mode=="preview" else "video.mp4")
     if target.is_file() and target.stat().st_size:
         print("Cached",target)
-        return
+        return target
     scene = setup(cfg)
     width,samples = PROFILES[mode]
     scene.render.engine = "CYCLES"
@@ -182,6 +182,7 @@ def build(name, mode):
     elapsed=round(time.monotonic()-start,2)
     (out/"build.json").write_text(json.dumps(dict(scene=cfg,mode=mode,seconds=elapsed,assets=sorted(used)),indent=2))
     print(elapsed,"seconds",target)
+    return target
 
 
 if __name__=="__main__":

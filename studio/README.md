@@ -1,5 +1,9 @@
 # Студия · сборка без звука
 
+[16 выпусков, сцены и реквизит](series/README.md) · [Тексты и монтажные планы](../content/series/README.md) · [Галерея](series/gallery.jpg)
+
+Для просмотра очереди запусти `python studio/batch.py`, для опорных кадров по номерам — `python studio/batch.py 1 2 3`.
+
 Все команды из корня lib-blender. Проверено на Python 3.13 с bpy 5.2.5 для вступления и 5.3.1 для A6 и A8, с FFmpeg. Публикация, диктор и титры в процесс не входят.
 
 ```powershell

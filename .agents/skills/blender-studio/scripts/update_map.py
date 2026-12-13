@@ -53,6 +53,21 @@ def details(paths):
         if asset not in paths:
             raise ValueError(f"{name}: missing {asset}")
         yield f"| {name} | {item['label']} | `{asset}` |"
+    yield from [
+        "",
+        "## Серия в порядке рендера",
+        "",
+        "| № | Банк | Выпуск | Сцены |",
+        "|---|---|---|---|",
+    ]
+    topics = json.loads(git("show", ":studio/series/topics.json"))
+    for topic in topics:
+        number = topic["id"]
+        page = f"content/series/{number:02}-{topic['slug']}.md"
+        if page not in paths or f"production/{topic['slug']}/episode.json" not in paths:
+            raise ValueError(f"Missing episode plan or {page}")
+        scenes = ", ".join(topic["scenes"])
+        yield f"| {number:02} | {topic['bank']:02} | [{topic['title']}](../../../../{page}) | {scenes} |"
     for path in sorted(paths):
         if not path.startswith("production/") or not path.endswith("/episode.json"):
             continue

@@ -39,3 +39,4 @@ def pipe(name, points, radius, mat):
     obj = bpy.data.objects.new(name, curve)
     bpy.context.collection.objects.link(obj)
     curve.materials.append(mat)
+    return obj

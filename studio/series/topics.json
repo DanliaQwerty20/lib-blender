@@ -1,0 +1,396 @@
+[
+  {
+    "id": 1,
+    "bank": 9,
+    "slug": "timeline",
+    "title": "2014 или 2022? Почему у войны две даты?",
+    "label": "Две даты",
+    "scenes": [
+      "topic_timeline",
+      "cut_rewind",
+      "cut_crimea",
+      "cut_east",
+      "cut_clause",
+      "cut_return",
+      "cut_years"
+    ],
+    "visible": "Катушка и лента с перфорацией на монтажном столе",
+    "next": "Привязать годы к плёнке. Добавить руку редактора, подлинный текст документа и подписи к карте.",
+    "assets": [
+      "prop_ukraine"
+    ],
+    "references": [
+      {
+        "title": "УВКПЧ ООН · раздел об истории конфликта, пункты 29–31",
+        "url": "https://ukraine.un.org/sites/default/files/2024-04/2024-03-20%20OHCHR%20Report%20on%20Occupation%20and%20Aftermath%20%281%29_0.pdf#page=13"
+      },
+      {
+        "title": "СБ ООН · резолюция 2202, приложение I",
+        "url": "https://digitallibrary.un.org/record/787968/files/S_RES_2202%282015%29-EN.pdf"
+      },
+      {
+        "title": "Natural Earth 5.1.1 · Admin 1, 1:10 млн, public domain",
+        "url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-admin-1-states-provinces/"
+      }
+    ]
+  },
+  {
+    "id": 2,
+    "bank": 10,
+    "slug": "ballots",
+    "title": "Крым. Что произошло между двумя голосованиями?",
+    "label": "Голосования",
+    "scenes": [
+      "topic_ballots",
+      "cut_slot"
+    ],
+    "visible": "Два условных бюллетеня в разных урнах",
+    "next": "Развести референдум и голосование Генассамблеи ООН по месту, дате и правовому смыслу. Две урны служат метафорой.",
+    "assets": [
+      "topic_ballots"
+    ],
+    "references": [
+      {
+        "title": "Генассамблея ООН · 68/262, преамбула и пункт 5",
+        "url": "https://digitallibrary.un.org/nanna/record/767883/files/A_RES_68_262-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=2"
+      },
+      {
+        "title": "УВКПЧ ООН · пункт 29, события 18 марта",
+        "url": "https://ukraine.un.org/sites/default/files/2024-04/2024-03-20%20OHCHR%20Report%20on%20Occupation%20and%20Aftermath%20%281%29_0.pdf#page=13"
+      }
+    ]
+  },
+  {
+    "id": 3,
+    "bank": 11,
+    "slug": "lounge",
+    "title": "MH17. Рейс, который так и не долетел",
+    "label": "Рейс MH17",
+    "scenes": [
+      "topic_lounge",
+      "cut_sign"
+    ],
+    "visible": "Пустой зал прилёта, металлические кресла и подвесное табло",
+    "next": "Строку рейса и дату вынести на табло в монтаже.",
+    "assets": [
+      "prop_seat"
+    ],
+    "references": [
+      {
+        "title": "Правительство Нидерландов · маршрут и состав рейса",
+        "url": "https://www.government.nl/themes/justice-security-and-defence/mh17-incident"
+      },
+      {
+        "title": "Письмо S/2024/515 · с. 1, данные о погибших",
+        "url": "https://digitallibrary.un.org/record/4053624/files/S_2024_515-EN.pdf#page=1"
+      }
+    ]
+  },
+  {
+    "id": 4,
+    "bank": 12,
+    "slug": "minsk",
+    "title": "Минские соглашения. Что было написано в первом пункте?",
+    "label": "Минск",
+    "scenes": [
+      "topic_minsk",
+      "cut_midnight"
+    ],
+    "visible": "Папка на столе, линия под первым пунктом и настольные часы",
+    "next": "Подставить фрагмент первоисточника. Разделить дату согласования и срок из документа.",
+    "assets": [
+      "prop_clock",
+      "prop_pen"
+    ],
+    "references": [
+      {
+        "title": "СБ ООН · 2202, приложение I, пункт 1 на с. 2",
+        "url": "https://digitallibrary.un.org/record/787968/files/S_RES_2202%282015%29-EN.pdf"
+      }
+    ]
+  },
+  {
+    "id": 5,
+    "bank": 13,
+    "slug": "week",
+    "title": "Семь дней, за которые из Украины уехал миллион человек",
+    "label": "Семь дней",
+    "scenes": [
+      "topic_week",
+      "cut_ticket"
+    ],
+    "visible": "Семь карточек складываются в билет у чемодана",
+    "next": "Добавить даты и ссылку на первоисточник, пояснить расчёт среднего.",
+    "assets": [
+      "prop_suitcase",
+      "prop_ticket"
+    ],
+    "references": [
+      {
+        "title": "УВКПЧ ООН · пункт 31",
+        "url": "https://ukraine.un.org/sites/default/files/2024-04/2024-03-20%20OHCHR%20Report%20on%20Occupation%20and%20Aftermath%20%281%29_0.pdf#page=13"
+      },
+      {
+        "title": "УВКБ ООН · заявление от 3 марта 2022",
+        "url": "https://www.unhcr.org/us/news/news-releases/news-comment-1-million-refugees-have-fled-ukraine-week"
+      }
+    ]
+  },
+  {
+    "id": 6,
+    "bank": 15,
+    "slug": "press",
+    "title": "Мобилизация в России. Откуда взялись 300 тысяч?",
+    "label": "Мобилизация",
+    "scenes": [
+      "topic_press",
+      "cut_mic"
+    ],
+    "visible": "Пустая трибуна, два микрофона и занавес",
+    "next": "Вынести две атрибутированные цитаты. Разделить план и результат.",
+    "assets": [
+      "prop_microphone"
+    ],
+    "references": [
+      {
+        "title": "РБК · слова Сергея Шойгу 21 сентября 2022",
+        "url": "https://amp.rbc.ru/rbcnews/politics/21/09/2022/632ab3489a7947826d714899"
+      }
+    ]
+  },
+  {
+    "id": 7,
+    "bank": 16,
+    "slug": "exchange",
+    "title": "Тысяча на тысячу. Как прошли три дня обмена?",
+    "label": "Обмен",
+    "scenes": [
+      "topic_exchange",
+      "cut_coach"
+    ],
+    "visible": "Два встречных автобуса на условной дороге",
+    "next": "Три даты отдельным слоем. Автобусы не обозначают реальный маршрут или вместимость.",
+    "assets": [
+      "prop_coach"
+    ],
+    "references": [
+      {
+        "title": "Стенограмма СБ ООН S/PV.9924 · с. 22, даты и формат обмена",
+        "url": "https://digitallibrary.un.org/nanna/record/4083783/files/S_PV.9924-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=22"
+      }
+    ]
+  },
+  {
+    "id": 8,
+    "bank": 5,
+    "slug": "kitchen",
+    "title": "556 тысяч человек без света. Что произошло в Белгородской области?",
+    "label": "Без света",
+    "scenes": [
+      "topic_kitchen",
+      "cut_switch",
+      "cut_heat",
+      "cut_tap",
+      "cut_room"
+    ],
+    "visible": "Ключ на столе, лампа, кран и радиатор в одной кухне",
+    "next": "Указать дату и автора сообщения. Оставить группы пересекающимися, не складывать числа.",
+    "assets": [
+      "prop_key",
+      "prop_lamp"
+    ],
+    "references": [
+      {
+        "title": "РБК · утреннее сообщение Вячеслава Гладкова 9 января 2026",
+        "url": "https://amp.rbc.ru/rbcnews/rbcfreenews/696080779a7947033758297e"
+      }
+    ]
+  },
+  {
+    "id": 9,
+    "bank": 4,
+    "slug": "shift",
+    "title": "Чернобыль. Рабочая смена длиной почти в месяц",
+    "label": "Чернобыль",
+    "scenes": [
+      "topic_shift",
+      "cut_badge"
+    ],
+    "visible": "Пропуск, календарь и часы сменяют дневное и ночное освещение",
+    "next": "Добавить даты начала и завершения смены без вымышленных имён.",
+    "assets": [
+      "prop_calendar",
+      "prop_badge",
+      "prop_clock"
+    ],
+    "references": [
+      {
+        "title": "МАГАТЭ · положение на ЧАЭС, с. 8–9",
+        "url": "https://www.iaea.org/sites/default/files/documents/ukraine-report.pdf#page=8"
+      }
+    ]
+  },
+  {
+    "id": 10,
+    "bank": 2,
+    "slug": "kakhovka",
+    "title": "Каховская ГЭС. Как наводнение оставило людей без питьевой воды?",
+    "label": "Каховская ГЭС",
+    "scenes": [
+      "flood",
+      "shore",
+      "pour"
+    ],
+    "visible": "Лодка и бутылка, обнажившийся берег, вода в стакане",
+    "next": "Использовать существующие планы. Для остальных см. production/kakhovka/episode.json.",
+    "assets": [
+      "blue_cap",
+      "boat"
+    ],
+    "references": [
+      {
+        "title": "ЮНИСЕФ · последствия для водоснабжения, с. 34",
+        "url": "https://www.unicef.org/ukraine/en/media/49211/file/UNICEF_SitAn_Summary_2024_ENG.pdf.pdf#page=34"
+      },
+      {
+        "title": "ЮНЕП · экологические последствия разрушения плотины",
+        "url": "https://wedocs.unep.org/server/api/core/bitstreams/d16d8f8a-ee13-463e-b051-448ddbf1577e/content#page=20"
+      }
+    ]
+  },
+  {
+    "id": 11,
+    "bank": 17,
+    "slug": "theatre",
+    "title": "Мариуполь. Зачем перед театром написали «ДЕТИ»?",
+    "label": "Театр",
+    "scenes": [
+      "topic_theatre",
+      "cut_square"
+    ],
+    "visible": "Условная архитектурная модель театра с площадью",
+    "next": "Нанести «ДЕТИ» на схеме с двух сторон театра. Пометить кадр как иллюстрацию.",
+    "assets": [
+      "topic_theatre"
+    ],
+    "references": [
+      {
+        "title": "Amnesty International · расследование, 30 июня 2022",
+        "url": "https://www.amnesty.org/en/latest/news/2022/06/ukraine-deadly-mariupol-theatre-strike-a-clear-war-crime-by-russian-forces-new-investigation/"
+      }
+    ]
+  },
+  {
+    "id": 12,
+    "bank": 3,
+    "slug": "evacuation",
+    "title": "Курская область. Сколько человек покинули свои дома?",
+    "label": "Эвакуация",
+    "scenes": [
+      "topic_evacuation",
+      "cut_bench"
+    ],
+    "visible": "Два билета на скамье, чемодан и автобус",
+    "next": "Подписать два отчёта с датами и отдельно план. Не выводить число оставшихся вычитанием.",
+    "assets": [
+      "prop_ticket",
+      "prop_suitcase",
+      "prop_coach"
+    ],
+    "references": [
+      {
+        "title": "РБК · сообщения Алексея Смирнова за 12 и 22 августа 2024",
+        "url": "https://amp.rbc.ru/rbcnews/politics/22/08/2024/66c71f659a794732e86de7f2"
+      }
+    ]
+  },
+  {
+    "id": 13,
+    "bank": 21,
+    "slug": "ferry",
+    "title": "Крымский мост. Что произошло после взрыва?",
+    "label": "Переправа",
+    "scenes": [
+      "topic_ferry",
+      "cut_deck"
+    ],
+    "visible": "Автобус на гражданском пароме",
+    "next": "Добавить дату и различия в условиях проезда для разных видов транспорта.",
+    "assets": [
+      "prop_coach",
+      "prop_ticket"
+    ],
+    "references": [
+      {
+        "title": "РБК · сообщение 9 октября 2022",
+        "url": "https://amp.rbc.ru/rbcnews/society/09/10/2022/6342b84b9a7947e4668d7a57"
+      }
+    ]
+  },
+  {
+    "id": 14,
+    "bank": 24,
+    "slug": "station",
+    "title": "Когда за ударами по российским НПЗ последовал дефицит бензина",
+    "label": "Бензин",
+    "scenes": [
+      "topic_station",
+      "cut_notice"
+    ],
+    "visible": "Колонка условной АЗС и подвесная табличка",
+    "next": "Добавить надпись «Временно нет». Источник говорит о топливе во многих местах без перечисления марок бензина и городов. Для публикации уточнить заголовок.",
+    "assets": [
+      "topic_station"
+    ],
+    "references": [
+      {
+        "title": "УВКПЧ ООН · 9 декабря 2026, пункт 34",
+        "url": "https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf"
+      }
+    ]
+  },
+  {
+    "id": 15,
+    "bank": 26,
+    "slug": "shelf",
+    "title": "Как удар по складу добрался до полки супермаркета",
+    "label": "Супермаркет",
+    "scenes": [
+      "topic_shelf",
+      "cut_stock"
+    ],
+    "visible": "Промежуток в ряду товаров на полке, коробки на заднем плане",
+    "next": "Добавить схему движения партии и ссылку на источник. Не придумывать цены или бренды.",
+    "assets": [
+      "prop_parcel"
+    ],
+    "references": [
+      {
+        "title": "УВКПЧ ООН · 9 декабря 2026, пункт 30",
+        "url": "https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf"
+      }
+    ]
+  },
+  {
+    "id": 16,
+    "bank": 25,
+    "slug": "sorting",
+    "title": "Когда под удар попали склады российских маркетплейсов",
+    "label": "Маркетплейсы",
+    "scenes": [
+      "topic_sorting",
+      "cut_label"
+    ],
+    "visible": "Посылка с этикеткой на роликовой ленте",
+    "next": "При монтаже добавить карточку статуса заказа. Отделить условный заказ от сообщения источника.",
+    "assets": [
+      "prop_parcel"
+    ],
+    "references": [
+      {
+        "title": "УВКПЧ ООН · 9 декабря 2026, пункт 34",
+        "url": "https://ukraine.ohchr.org/sites/default/files/2026-12/2026-12-09%20OHCHR%2045th%20periodic%20report%20on%20Ukraine%20ENG.pdf"
+      }
+    ]
+  }
+]

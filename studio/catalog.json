@@ -59,5 +59,214 @@
     "license": "project",
     "credit": "Reels Studio",
     "source": "../production/kakhovka/cut/pour.py"
+  },
+  "topic_timeline": {
+    "label": "01 · Катушка и лента с перфорацией на монтажном столе",
+    "file": "assets/series/timeline.blend",
+    "source": "series/archive.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_ballots": {
+    "label": "02 · Два условных бюллетеня в разных урнах",
+    "file": "assets/series/ballots.blend",
+    "source": "series/archive.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_lounge": {
+    "label": "03 · Пустой зал прилёта, металлические кресла и подвесное табло",
+    "file": "assets/series/lounge.blend",
+    "source": "series/travel.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_minsk": {
+    "label": "04 · Папка на столе, линия под первым пунктом и настольные часы",
+    "file": "assets/series/minsk.blend",
+    "source": "series/archive.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_week": {
+    "label": "05 · Семь карточек складываются в билет у чемодана",
+    "file": "assets/series/week.blend",
+    "source": "series/travel.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_press": {
+    "label": "06 · Пустая трибуна, два микрофона и занавес",
+    "file": "assets/series/press.blend",
+    "source": "series/archive.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_exchange": {
+    "label": "07 · Два встречных автобуса на условной дороге",
+    "file": "assets/series/exchange.blend",
+    "source": "series/travel.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_kitchen": {
+    "label": "08 · Ключ на столе, лампа, кран и радиатор в одной кухне",
+    "file": "assets/series/kitchen.blend",
+    "source": "series/city.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_shift": {
+    "label": "09 · Пропуск, календарь и часы сменяют дневное и ночное освещение",
+    "file": "assets/series/shift.blend",
+    "source": "series/archive.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_theatre": {
+    "label": "11 · Условная архитектурная модель театра с площадью",
+    "file": "assets/series/theatre.blend",
+    "source": "series/city.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_evacuation": {
+    "label": "12 · Два билета на скамье, чемодан и автобус",
+    "file": "assets/series/evacuation.blend",
+    "source": "series/travel.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_ferry": {
+    "label": "13 · Автобус на гражданском пароме",
+    "file": "assets/series/ferry.blend",
+    "source": "series/travel.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_station": {
+    "label": "14 · Колонка условной АЗС и подвесная табличка",
+    "file": "assets/series/station.blend",
+    "source": "series/city.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_shelf": {
+    "label": "15 · Промежуток в ряду товаров на полке, коробки на заднем плане",
+    "file": "assets/series/shelf.blend",
+    "source": "series/city.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "topic_sorting": {
+    "label": "16 · Посылка с этикеткой на роликовой ленте",
+    "file": "assets/series/sorting.blend",
+    "source": "series/city.py",
+    "license": "project",
+    "credit": "Reels Studio"
+  },
+  "prop_suitcase": {
+    "label": "Чемодан с биркой и выдвижной ручкой",
+    "file": "assets/series/week.blend",
+    "source": "series/travel.py",
+    "license": "project",
+    "credit": "Reels Studio",
+    "collection": "Suitcase"
+  },
+  "prop_coach": {
+    "label": "Междугородний автобус",
+    "file": "assets/series/evacuation.blend",
+    "source": "series/travel.py",
+    "license": "project",
+    "credit": "Reels Studio",
+    "collection": "Coach"
+  },
+  "prop_ticket": {
+    "label": "Билет с корешком",
+    "file": "assets/series/evacuation.blend",
+    "source": "series/travel.py",
+    "license": "project",
+    "credit": "Reels Studio",
+    "collection": "Ticket"
+  },
+  "prop_seat": {
+    "label": "Секция сидений в зале ожидания",
+    "file": "assets/series/lounge.blend",
+    "source": "series/travel.py",
+    "license": "project",
+    "credit": "Reels Studio",
+    "collection": "Terminal seat"
+  },
+  "prop_clock": {
+    "label": "Настольные часы со стрелками",
+    "file": "assets/series/minsk.blend",
+    "source": "series/archive.py",
+    "license": "project",
+    "credit": "Reels Studio",
+    "collection": "Desk clock"
+  },
+  "prop_pen": {
+    "label": "Ручка",
+    "file": "assets/series/minsk.blend",
+    "source": "series/archive.py",
+    "license": "project",
+    "credit": "Reels Studio",
+    "collection": "Fountain pen"
+  },
+  "prop_badge": {
+    "label": "Пропуск на клипсе",
+    "file": "assets/series/shift.blend",
+    "source": "series/archive.py",
+    "license": "project",
+    "credit": "Reels Studio",
+    "collection": "Badge"
+  },
+  "prop_calendar": {
+    "label": "Лист настольного календаря",
+    "file": "assets/series/shift.blend",
+    "source": "series/archive.py",
+    "license": "project",
+    "credit": "Reels Studio",
+    "collection": "Calendar"
+  },
+  "prop_parcel": {
+    "label": "Посылка с этикеткой",
+    "file": "assets/series/shelf.blend",
+    "source": "series/city.py",
+    "license": "project",
+    "credit": "Reels Studio",
+    "collection": "Parcel"
+  },
+  "prop_key": {
+    "label": "Ключ с брелоком",
+    "file": "assets/series/kitchen.blend",
+    "source": "series/city.py",
+    "license": "project",
+    "credit": "Reels Studio",
+    "collection": "House key"
+  },
+  "prop_lamp": {
+    "label": "Лампа с выключателем",
+    "file": "assets/series/kitchen.blend",
+    "source": "series/city.py",
+    "license": "project",
+    "credit": "Reels Studio",
+    "collection": "Table lamp"
+  },
+  "prop_microphone": {
+    "label": "Микрофон с ветрозащитой",
+    "file": "assets/series/press.blend",
+    "source": "series/archive.py",
+    "license": "project",
+    "credit": "Reels Studio",
+    "collection": "Microphone"
+  },
+  "prop_ukraine": {
+    "label": "Контур Украины с Крымом · обзорная схема",
+    "file": "assets/series/timeline.blend",
+    "source": "series/archive.py",
+    "license": "project",
+    "credit": "Reels Studio · Natural Earth 5.1.1, public domain",
+    "collection": "Ukraine silhouette"
   }
 }
